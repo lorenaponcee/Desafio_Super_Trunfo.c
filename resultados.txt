@@ -1,0 +1,7 @@
+
+--- Resultado da Rodada ---
+Carta 1: Alemanha | Pop: 80000 | Área: 70000.00 | PIB: 60000.00 | Pontos: 500 | Dens: 1.14
+Carta 2: Brasil | Pop: 90000 | Área: 8000.00 | PIB: 7000000.00 | Pontos: 600000 | Dens: 11.25
+Atributos escolhidos: 4 e 1
+Vencedor: Brasil
+---------------------------
